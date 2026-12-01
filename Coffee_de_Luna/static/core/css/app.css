@@ -19,15 +19,15 @@
     --paper: #f6f3ec;
     --white: #fffdf8;
     --cream: #f0ece2;
-    --ink: #263127;
-    --muted: #697465;
+    --ink: #30251f;
+    --muted: #75665c;
     --line: #e0dfd4;
-    --green: #294e3e;
-    --green-dark: #1c3b2d;
-    --primary: #294e3e;
-    --primary-hover: #1c3b2d;
+    --green: #7a3e2f;
+    --green-dark: #5b2c23;
+    --primary: #7a3e2f;
+    --primary-hover: #5b2c23;
     --on-primary: #fffdf4;
-    --sage: #e5ecdf;
+    --sage: #efe2dc;
     --gold: #b99560;
     --amber: #936521;
     --warning-bg: #f6ebd7;
@@ -1412,7 +1412,7 @@ textarea {
     align-items: center;
     max-width: 1400px;
     margin: auto;
-    padding: 64px max(4vw, 24px) 65px;
+    padding: 64px max(2.5vw, 20px) 65px;
     gap: 30px;
     overflow: hidden;
 }
@@ -1443,28 +1443,6 @@ textarea {
 
 .shop-hero .button-row {
     gap: 24px;
-}
-
-.hero-perks {
-    display: flex;
-    align-items: center;
-    gap: 23px;
-    font-size: .8125rem;
-    color: var(--muted);
-    margin-top: 35px;
-    flex-wrap: wrap;
-}
-
-.hero-perks>span {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-.hero-perks .icon {
-    width: 18px;
-    height: 18px;
-    color: var(--green);
 }
 
 .shop-hero-visual {
@@ -1500,27 +1478,10 @@ textarea {
     border-radius: 50%;
 }
 
-.hero-note {
-    position: absolute;
-    bottom: 0;
-    right: 0;
-    border-radius: 12px;
-    padding: 13px 18px;
-    background: var(--white);
-    border: 1px solid var(--line);
-    font-size: .8125rem;
-    display: flex;
-    gap: 8px;
-    align-items: center;
-    z-index: 2;
-    color: var(--green);
-    box-shadow: var(--shadow);
-}
-
 .shop-order-section {
     max-width: 1460px;
     margin: auto;
-    padding: 45px max(4vw, 24px) 70px;
+    padding: 45px max(2.5vw, 20px) 70px;
     border-top: 1px solid var(--line);
 }
 
@@ -3803,10 +3764,6 @@ textarea {
         font-size: .9375rem;
     }
 
-    .hero-perks {
-        gap: 13px;
-    }
-
     .shop-hero .button-row {
         gap: 17px;
     }
@@ -4015,21 +3972,6 @@ textarea {
 
     .shop-hero-visual {
         height: 290px;
-    }
-
-    .hero-note {
-        font-size: .6875rem;
-        padding: 10px 12px;
-    }
-
-    .hero-note .icon {
-        width: 16px;
-        height: 16px;
-    }
-
-    .hero-perks {
-        font-size: .75rem;
-        margin-top: 25px;
     }
 
     .shop-order-section {
@@ -4295,22 +4237,11 @@ textarea {
         font-size: .8125rem;
     }
 
-    .hero-perks {
-        gap: 15px;
-        font-size: .75rem;
-        margin-top: 25px;
-    }
-
     .shop-hero-visual {
         height: 245px;
         max-width: 360px;
         margin: 0 auto;
         width: 100%;
-    }
-
-    .hero-note {
-        right: 2px;
-        bottom: 2px;
     }
 
     .shop-hero-visual>img {
@@ -4756,11 +4687,6 @@ textarea {
 
     .product-info h3 {
         font-size: 1.25rem;
-    }
-
-    .hero-perks {
-        font-size: .6875rem;
-        gap: 10px;
     }
 
     .menu-guide {

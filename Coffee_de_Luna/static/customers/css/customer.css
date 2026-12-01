@@ -1,13 +1,13 @@
 /* Coffee de Luna customer experience. Layout and colour follow the shared theme. */
 :root {
     --portal-peach: #f1e3d9;
-    --portal-moss: #e5eadf;
+    --portal-moss: #eadbd3;
     --portal-rose: #eee1df;
 }
 
 :root[data-theme="dark"] {
     --portal-peach: #3b3028;
-    --portal-moss: #293c2d;
+    --portal-moss: #3d2923;
     --portal-rose: #392c2b;
 }
 
@@ -34,7 +34,7 @@ body.public-site {
 }
 
 .cafe-home {
-    width: min(1280px, calc(100% - 80px));
+    width: min(1280px, calc(100% - 48px));
     margin: 38px auto 80px;
 }
 
@@ -980,9 +980,9 @@ body.public-site {
 /* The footer is part of the page flow, after a main area that fills short pages. */
 .luna-footer {
     --footer-ink: #f7f1e3;
-    --footer-muted: #d1dacb;
+    --footer-muted: #d8c6bb;
     --footer-line: #ffffff25;
-    background: #203b30;
+    background: #4b261f;
     color: var(--footer-ink);
     margin-top: auto;
     overflow: hidden;
@@ -1018,7 +1018,7 @@ body.public-site {
 .footer-menu-button {
     border-radius: 28px;
     background: #e7d9b8;
-    color: #253d30;
+    color: #4b261f;
     border: 1px solid #e7d9b8;
     min-height: 50px;
     padding: 14px 22px;

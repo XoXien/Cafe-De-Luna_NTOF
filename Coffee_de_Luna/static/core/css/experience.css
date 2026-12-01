@@ -29,7 +29,7 @@
 }
 
 .ritual-page {
-    width: min(1280px, calc(100% - 80px));
+    width: min(1280px, calc(100% - 48px));
     margin: 48px auto 80px;
 }
 
@@ -66,7 +66,7 @@
 }
 
 .service-banner {
-    width: min(1280px, calc(100% - 80px));
+    width: min(1280px, calc(100% - 48px));
     margin: 25px auto;
     display: flex;
     align-items: flex-start;
@@ -124,7 +124,7 @@
     align-items: center;
     gap: 28px;
     padding: 30px;
-    background: #203e32;
+    background: #4b261f;
     color: #f7f1df;
     border-radius: 20px;
     position: relative;
@@ -193,13 +193,13 @@
     width: 100%;
     height: 100%;
     border-radius: 50%;
-    background: #284638;
+    background: #3e211b;
     transform: translateX(-10%);
     transition: transform 1s;
 }
 
 .moon-phase-0>span {
-    background: #34513d;
+    background: #563027;
 }
 
 .moon-phase-0>span:after {
@@ -403,7 +403,7 @@
 }
 
 .luna-spotlight {
-    width: min(1280px, calc(100% - 80px));
+    width: min(1280px, calc(100% - 48px));
     display: grid;
     grid-template-columns: 240px 1fr;
     gap: 42px;
@@ -1502,7 +1502,7 @@
 
 /* The café's real favourites: a daily feature beside the rolling sales list. */
 .popular-coffee {
-    width: min(1280px, calc(100% - 80px));
+    width: min(1280px, calc(100% - 48px));
     margin: 55px auto;
 }
 
@@ -1558,7 +1558,7 @@
 }
 
 .today-picks {
-    background: #203e32;
+    background: #4b261f;
     color: #f7f1df;
     position: relative;
     isolation: isolate;
@@ -2143,7 +2143,7 @@
     display: grid;
     grid-template-columns: .95fr 1fr;
     max-width: 1110px;
-    width: calc(100% - 80px);
+    width: calc(100% - 48px);
     margin: 52px auto 75px;
     border-radius: 25px;
     overflow: hidden;
@@ -2153,7 +2153,7 @@
 
 .luna-auth-story {
     padding: 44px 38px 33px;
-    background: #203e32;
+    background: #4b261f;
     color: #f4edda;
     display: flex;
     flex-direction: column;

@@ -1,8 +1,8 @@
 /* A quiet, friendly recovery screen with the same café colors and theme controls. */
 .luna-error-page {
-    --error-surface: #e7efe7;
-    --error-ink: #294e3e;
-    --error-muted: #587362;
+    --error-surface: #f2e7e0;
+    --error-ink: #7a3e2f;
+    --error-muted: #80665a;
     min-height: 100svh;
     display: flex;
     flex-direction: column;
@@ -42,7 +42,7 @@
 }
 
 .luna-error-header .theme-toggle {
-    border-color: #294e3e25;
+    border-color: #7a3e2f25;
     background: transparent;
     color: var(--error-ink);
 }
@@ -100,9 +100,9 @@
     min-height: 46px;
     margin-top: 26px;
     padding: 13px 26px;
-    border: 1px solid #294e3e;
+    border: 1px solid #7a3e2f;
     border-radius: 12px;
-    background: #294e3e;
+    background: #7a3e2f;
     color: #fffdf4;
     font-size: .75rem;
     font-weight: 750;
@@ -113,9 +113,9 @@
 }
 
 .luna-error-home:hover {
-    background: #1c3b2d;
+    background: #5b2c23;
     transform: translateY(-2px);
-    box-shadow: 0 7px 18px #294e3e15;
+    box-shadow: 0 7px 18px #7a3e2f15;
 }
 
 .luna-error-home:focus-visible {
@@ -133,7 +133,7 @@
     display: block;
     width: 100%;
     height: auto;
-    filter: drop-shadow(0 8px 9px #294e3e06);
+    filter: drop-shadow(0 8px 9px #7a3e2f06);
 }
 
 .luna-error-signoff {
